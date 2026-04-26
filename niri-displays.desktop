@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=niri displays
+Comment=Monitor position editor for niri
+Exec=niri-displays
+Icon=preferences-desktop-display
+Type=Application
+Categories=System;Settings;
+Keywords=monitor;display;screen;position;niri;
